@@ -1,14 +1,14 @@
 # Basque translation for gxml.
 # Copyright (C) 2019 gxml's COPYRIGHT HOLDER
 # This file is distributed under the same license as the gxml package.
-# Asier Sarasua Garmendia <asiersarasua@ni.eus>, 2019, 2022, 2023.
+# Asier Saratsua Garmendia <asiersarasua@ni.eus>, 2019, 2022, 2023, 2026.
 #
 msgid ""
 msgstr "Project-Id-Version: gxml gxml-0.18\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gxml/issues\n"
-"POT-Creation-Date: 2022-08-29 23:13+0000\n"
-"PO-Revision-Date: 2023-04-08 10:00+0100\n"
-"Last-Translator: Asier Sarasua Garmendia <asiersarasua@ni.eus>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gxml/issues/\n"
+"POT-Creation-Date: 2026-04-10 18:31+0000\n"
+"PO-Revision-Date: 2026-12-27 10:00+0100\n"
+"Last-Translator: Asier Saratsua Garmendia <asiersarasua@ni.eus>\n"
 "Language-Team: Basque <librezale@librezale.eus>\n"
 "Language: eu\n"
 "MIME-Version: 1.0\n"
@@ -135,21 +135,30 @@ msgid "Error while attempting to instantiate root property object: %s"
 msgstr "Errorea erroko propietate-objektua instantziatzeko saioan: %s"
 
 #: gxml/Document.vala:189
-msgid "Creating a namespaced element with invalid node name"
-msgstr "Nodo-izen baliogabea duen izen-espaziodun elementu bat sortzen ari da"
+#, c-format
+msgid ""
+"Invalid qualified name '%s'. Only one ':' is allowed for namespace prefixes."
+msgstr "Izen kualifikatu baliogabea: '%s'. Soilik ':' bat onartzen da izen-espazioen aurrizkietan."
 
 #: gxml/Document.vala:196
-msgid "Creating a namespaced element with invalid namespace"
-msgstr "Izen-espazio baliogabea duen izen-espaziodun elementu bat sortzen ari da"
+#, c-format
+msgid ""
+"Invalid namespace for element '%s'. Ensure it has a valid prefix or "
+"namespace URI."
+msgstr "Izen-espazio baliogabea '%s' elementurako. Ziurtatu aurrizki eta URI baliozkoak dituela."
 
 #: gxml/Document.vala:200
+#, c-format
 msgid ""
-"Invalid namespace URI for xmlns prefix. Use http://www.w3.org/2000/xmlns/"
-msgstr "Izen-espazioaren URI baliogabea xmlns aurrizkirako. Erabili http://www.w3.org/2000/xmlns/"
+"Invalid namespace URI '%s' for 'xmlns' prefix. Expected: 'http://www.w3.org/"
+"2000/xmlns/'."
+msgstr "Izen-espazioaren URI baliogabea 'xmlns' aurrizkirako: '%s'. Honakoa espero zen: 'http://www.w3.org/2000/xmlns/'."
 
 #: gxml/Document.vala:204
-msgid "Only xmlns prefixs can be used with http://www.w3.org/2000/xmlns/"
-msgstr "xmlns aurrizkia soilik erabili daiteke http://www.w3.org/2000/xmlns/ helbidearekin"
+msgid ""
+"Only 'xmlns' prefix can be used with namespace URI 'http://www.w3.org/2000/"
+"xmlns/'."
+msgstr "'xmlns' aurrizkia soilik erabili daiteke izen-espazioaren 'http://www.w3.org/2000/xmlns/' URIarekin."
 
 #: gxml/Document.vala:244 gxml/XDocument.vala:276
 msgid "Can't import a Document"
@@ -185,197 +194,202 @@ msgstr "Desplazamendu baliogabea ordezko datuetarako"
 msgid "Invalid offset to split text"
 msgstr "Desplazamendu baliogabea testua zatitzeko"
 
-#: gxml/DomNode.vala:133
+#: gxml/DomNode.vala:145
 msgid "Text node with NULL string"
 msgstr "NULL katea duen testu-nodoa"
 
-#: gxml/DomNode.vala:140
+#: gxml/DomNode.vala:152
 msgid "Can't copy child text node"
 msgstr "Ezin da kopiatu testu haurraren nodoa"
 
-#: gxml/Element.vala:194
+#: gxml/Element.vala:220
 msgid "Invalid namespace URI stored in element's attribute"
 msgstr "Izen-espazioaren URI baliogabea gordeta elementuaren atributuetan"
 
-#: gxml/Element.vala:201 gxml/Element.vala:242
+#: gxml/Element.vala:227 gxml/Element.vala:268
 msgid "Invalid attribute name in element's attributes list"
 msgstr "Atributu-izen baliogabea elementuen atributuen zerrendan"
 
-#: gxml/Element.vala:257
+#: gxml/Element.vala:283
 msgid "Can't locate child node to remove"
 msgstr "Ezin da aurkitu kendu nahi den nodo haurra"
 
-#: gxml/Element.vala:487 gxml/Element.vala:553
+#: gxml/Element.vala:379 gxml/Element.vala:393
+#, c-format
+msgid "Error getting 'id' attribute: %s"
+msgstr "Errorea 'id' atributua eskuratzean: %s"
+
+#: gxml/Element.vala:583 gxml/Element.vala:649
 #, c-format
 msgid "Invalid attribute name: %s"
 msgstr "Atributu-izen baliogabea: %s"
 
-#: gxml/Element.vala:489 gxml/Element.vala:555
+#: gxml/Element.vala:585 gxml/Element.vala:651
 msgid "Invalid node type. GXml.Attr was expected"
 msgstr "Nodo mota baliogabea. GXml.Attr espero zen"
 
-#: gxml/Element.vala:512 gxml/Element.vala:531
+#: gxml/Element.vala:608 gxml/Element.vala:627
 #, c-format
 msgid "No index found for attribute %s"
 msgstr "Ez da indizerik aurkitu %s atributurako"
 
-#: gxml/Element.vala:540
+#: gxml/Element.vala:636
 #, c-format
 msgid "Invalid attribute's local name '%s': invalid use of ':' character"
 msgstr "Atributuaren izen lokal baliogabea '%s': ':' karakterearen erabilera baliogabea"
 
-#: gxml/Element.vala:544
+#: gxml/Element.vala:640
 #, c-format
 msgid "Namespace URI was not found: %s"
 msgstr "Izen-espazioaren URIa ez da aurkitu: %s"
 
-#: gxml/Element.vala:560
+#: gxml/Element.vala:656
 msgid ""
 "Namespace attributes prefixed with 'xmlns' should use a namespace uri http://"
 "www.w3.org/2000/xmlns"
 msgstr "'xmlns' aurrizkia duten izen-espazioko atributuek 'http://www.w3.org/2000/xmlns' izen-espazioko URI bat erabili behar dute"
 
-#: gxml/Element.vala:564
+#: gxml/Element.vala:660
 msgid ""
 "Namespace attributes prefixed with 'xml' should use a namespace uri http://"
 "www.w3.org/XML/1998/namespace"
 msgstr "'xml' aurrizkia duten izen-espazioko atributuek 'http://www.w3.org/XML/1998/namespace' izen-espazioko URI bat erabili behar dute"
 
-#: gxml/Element.vala:568
+#: gxml/Element.vala:664
 msgid ""
 "Namespace attributes prefixed with 'xsi' should use a namespace uri http://"
 "www.w3.org/2001/XMLSchema-instance"
 msgstr "'xsi' aurrizkia duten izen-espazioko atributuek 'http://www.w3.org/2001/XMLSchema-instance' izen-espazioko URI bat erabili behar dute"
 
-#: gxml/Element.vala:572
+#: gxml/Element.vala:668
 msgid ""
 "Namespace attributes prefixed with 'html' should use a namespace uri http://"
 "www.w3.org/1999/xhtml"
 msgstr "'html' aurrizkia duten izen-espazioko atributuek 'http://www.w3.org/1999/xhtml' izen-espazioko URI bat erabili behar dute"
 
-#: gxml/Element.vala:576
+#: gxml/Element.vala:672
 msgid ""
 "Namespace attributes prefixed with 'MathML' should use a namespace uri "
 "http://www.w3.org/1998/Math/MathML"
 msgstr "'MathML' aurrizkia duten izen-espazioko atributuek 'http://www.w3.org/1998/Math/MathML' izen-espazioko URI bat erabili behar dute"
 
-#: gxml/Element.vala:580
+#: gxml/Element.vala:676
 msgid ""
 "Namespace attributes prefixed with 'xlink' should use a namespace uri http://"
 "www.w3.org/1999/xlink"
 msgstr "'xlink' aurrizkia duten izen-espazioko atributuek 'http://www.w3.org/1999/xlink' izen-espazioko URI bat erabili behar dute"
 
-#: gxml/Element.vala:584
+#: gxml/Element.vala:680
 msgid ""
 "Namespace attributes prefixed with 'svg' should use a namespace uri http://"
 "www.w3.org/2000/svg"
 msgstr "'svg' aurrizkia duten izen-espazioko atributuek 'http://www.w3.org/2000/svg' izen-espazioko URI bat erabili behar dute"
 
-#: gxml/Element.vala:591
+#: gxml/Element.vala:687
 #, c-format
 msgid "Namespaced attributes should provide a non-null, non-empty prefix: %s"
 msgstr "Izen-espazioko atributuek nulua ez den eta hutsik ez dagoen aurrizki bat eman behar dute: %s"
 
-#: gxml/Element.vala:595
+#: gxml/Element.vala:691
 msgid "Invalid namespace attribute's name."
 msgstr "Izen-espazioaren atributuaren izen baliogabea."
 
-#: gxml/Element.vala:612
+#: gxml/Element.vala:708
 #, c-format
 msgid "Trying to add an attribute with an undefined namespace's prefix: %s"
 msgstr "Definitu gabeko izen-espazioko aurrizki bat duen atributua gehitzeko saioa: %s"
 
-#: gxml/Element.vala:619
+#: gxml/Element.vala:715
 msgid "Trying to add an attribute with an undefined namespace's URI"
 msgstr "Definitu gabeko izen-espazioko aurrizki bat duen atributua gehitzeko saioa: %s"
 
-#: gxml/Element.vala:671
+#: gxml/Element.vala:772
 #, c-format
 msgid "Error getting attribute with namespace: %s"
 msgstr "Errorea honako izen-espazioa duen atributua eskuratzean: %s"
 
-#: gxml/Element.vala:687
+#: gxml/Element.vala:788
 msgid "Invalid attribute name. Just one prefix is allowed"
 msgstr "Atributu-izen baliogabea. Aurrizki bakarra onartzen da"
 
-#: gxml/Element.vala:692
+#: gxml/Element.vala:793
 #, c-format
 msgid "Invalid attribute name. Invalid use of colon: %s"
 msgstr "Atributu-izen baliogabea. Puntuaren erabilera baliogabea: %s"
 
-#: gxml/Element.vala:696
+#: gxml/Element.vala:797
 msgid "Invalid namespace. If prefix is null, namespace URI should not be null"
 msgstr "Izen-espazio baliogabea. Aurrizkia nulua bada, izen-espazioaren URIak ez luke nulua izan beharko"
 
-#: gxml/Element.vala:700
+#: gxml/Element.vala:801
 msgid ""
 "Invalid namespace definition. No prefixed attributes should use 'xmlns' as "
 "name"
 msgstr "Izen-espazioaren definizio baliogabea. Aurrizkidun atributuek ez lukete 'xmlns' izenik erabili beharko"
 
-#: gxml/Element.vala:704
+#: gxml/Element.vala:805
 msgid "'xml' namespace should not be defined"
 msgstr "'xml' izen-espazioak ez luke definituta egon beharko"
 
-#: gxml/Element.vala:708
+#: gxml/Element.vala:809
 msgid "'xmlns' namespace should not be defined"
 msgstr "'xmlns' izen-espazioak ez luke definituta egon beharko"
 
-#: gxml/Element.vala:716
+#: gxml/Element.vala:817
 msgid ""
-"Invalid namespace. If prefix is 'xml', namespace URI should be http://www.w3."
-"org/XML/1998/namespace"
+"Invalid namespace. If prefix is 'xml', namespace URI should be http://"
+"www.w3.org/XML/1998/namespace"
 msgstr "Izen-espazio baliogabea. Aurrizkia 'xml' bada, izen-espazioaren URIak 'http://www.w3.org/XML/1998/namespace' izan beharko luke"
 
-#: gxml/Element.vala:723
+#: gxml/Element.vala:824
 msgid ""
 "Invalid namespace definition. If attribute's prefix is 'xmlns', namespace "
 "URI should be http://www.w3.org/2000/xmlns"
 msgstr "Izen-espazio baliogabea. Aurrizkia 'xmlns' bada, izen-espazioaren URIak 'http://www.w3.org/2000/xmlns' izan beharko luke"
 
-#: gxml/Element.vala:730
+#: gxml/Element.vala:831
 msgid ""
 "Invalid namespace. If attribute's prefix is 'html', namespace URI should be "
 "http://www.w3.org/1999/xhtml"
 msgstr "Izen-espazio baliogabea. Aurrizkia 'html' bada, izen-espazioaren URIak 'http://www.w3.org/1999/xhtml' izan beharko luke"
 
-#: gxml/Element.vala:737
+#: gxml/Element.vala:838
 msgid ""
 "Invalid namespace. If attribute's prefix is 'xsi', namespace URI should be "
 "http://www.w3.org/2001/XMLSchema-instance"
 msgstr "Izen-espazio baliogabea. Aurrizkia 'xsi' bada, izen-espazioaren URIak 'http://www.w3.org/2001/XMLSchema-instance' izan beharko luke"
 
-#: gxml/Element.vala:744
+#: gxml/Element.vala:845
 msgid ""
 "Invalid namespace. If attribute's prefix is 'MathML', namespace URI should "
 "be http://www.w3.org/1998/Math/MathML"
 msgstr "Izen-espazio baliogabea. Aurrizkia 'MathML' bada, izen-espazioaren URIak 'http://www.w3.org/1998/Math/MathML' izan beharko luke"
 
-#: gxml/Element.vala:751
+#: gxml/Element.vala:852
 msgid ""
 "Invalid namespace. If attribute's prefix is 'svg', namespace URI should be "
 "http://www.w3.org/2000/svg"
 msgstr "Izen-espazio baliogabea. Aurrizkia 'svg' bada, izen-espazioaren URIak 'http://www.w3.org/2000/svg' izan beharko luke"
 
-#: gxml/Element.vala:758
+#: gxml/Element.vala:859
 msgid ""
 "Invalid namespace. If attribute's prefix is 'xlink', namespace URI should be "
 "http://www.w3.org/1999/xlink"
 msgstr "Izen-espazio baliogabea. Aurrizkia 'xlink' bada, izen-espazioaren URIak 'http://www.w3.org/1999/xlink' izan beharko luke"
 
-#: gxml/Element.vala:763
+#: gxml/Element.vala:864
 msgid "Setting namespaced property error: "
 msgstr "Errorea izen-espaziodun propietatea ezartzean: "
 
-#: gxml/Element.vala:769
+#: gxml/Element.vala:870
 msgid "Removing attribute Error: "
 msgstr "Errorea atributua kentzean: "
 
-#: gxml/Element.vala:774
+#: gxml/Element.vala:875
 msgid "Removing namespaced attribute Error: "
 msgstr "Errorea izen-espaziodun atributua kentzean: "
 
-#: gxml/Element.vala:940
+#: gxml/Element.vala:1046
 #, c-format
 msgid "Error parsing child's buffer: %s"
 msgstr "Errorea haurraren bufferra analizatzean: %s"
@@ -393,65 +407,65 @@ msgstr "'%s' testua ezin izan da analizatu honako enumerazio motara: %s"
 msgid "No primary key and/or secondary key was found"
 msgstr "Ez da gako nagusirik edo bigarren mailako gakorik aurkitu"
 
-#: gxml/Node.vala:156
+#: gxml/Node.vala:179
 msgid "Text content in element can't be created"
 msgstr "Elementuko testu-edukia ezin izan da sortu"
 
-#: gxml/Node.vala:209 gxml/XNode.vala:328
+#: gxml/Node.vala:232 gxml/XNode.vala:328
 msgid "Can't find node position"
 msgstr "Ez da aurkitu nodoaren posizioa"
 
-#: gxml/Node.vala:257 gxml/Node.vala:300 gxml/XNode.vala:359
+#: gxml/Node.vala:280 gxml/Node.vala:323 gxml/XNode.vala:359
 msgid "Invalid attempt to add invalid node type"
 msgstr "Baliogabeko saioa baliogabeko nodo mota gehitzeko"
 
-#: gxml/Node.vala:260 gxml/XNode.vala:361
+#: gxml/Node.vala:283 gxml/XNode.vala:361
 msgid "Can't find child to insert node before"
 msgstr "Ez da aurkitu haurra, haren aurretik nodoa txertatzeko"
 
-#: gxml/Node.vala:265 gxml/Node.vala:306 gxml/XNode.vala:365
+#: gxml/Node.vala:288 gxml/Node.vala:329 gxml/XNode.vala:365
 msgid "Invalid attempt to insert a node"
 msgstr "Baliogabeko saioa nodo bat txertatzeko"
 
-#: gxml/Node.vala:273 gxml/Node.vala:313 gxml/XNode.vala:372
+#: gxml/Node.vala:296 gxml/Node.vala:336 gxml/XNode.vala:372
 msgid "Invalid attempt to insert an invalid node type"
 msgstr "Nodo mota baliogabea txertatzeko saio baliogabea"
 
-#: gxml/Node.vala:291
+#: gxml/Node.vala:314
 msgid "Node type is invalid. Can't append as child"
 msgstr "Nodo mota baliogabea da. Ezin da erantsi haur gisa"
 
-#: gxml/Node.vala:294
+#: gxml/Node.vala:317
 msgid "Invalid attempt to append a child with different parent document"
 msgstr "Dokumentu guraso desberdina duen haur bat eransteko saio baliogabea"
 
-#: gxml/Node.vala:302 gxml/XNode.vala:394
+#: gxml/Node.vala:325 gxml/XNode.vala:394
 msgid "Can't find child node to replace or child have a different parent"
 msgstr "Ezin da aurkitu ordeztu nahi den nodo haurra edo haurrak beste guraso bat du"
 
-#: gxml/Node.vala:316 gxml/XNode.vala:375
+#: gxml/Node.vala:339 gxml/XNode.vala:375
 msgid ""
 "Invalid attempt to insert a document's type or text node to an invalid parent"
 msgstr "Baliozkoa ez den nodo guraso bati dokumentu mota bat edo testu nodo bat gehitzeko saio baliogabea"
 
-#: gxml/Node.vala:328 gxml/XNode.vala:438
+#: gxml/Node.vala:351 gxml/XNode.vala:438
 msgid "Can't find child node to remove or child have a different parent"
 msgstr "Ezin da aurkitu kenedu nahi den nodo haurra edo haurrak beste guraso bat du"
 
-#: gxml/Object.vala:170
+#: gxml/Object.vala:211
 msgid "Enumeration is out of range"
 msgstr "Enumerazioa barrutitik kanpo dago"
 
-#: gxml/Object.vala:285
+#: gxml/Object.vala:326
 msgid "Enumeration can't be parsed from string"
 msgstr "Enumerazioa ezin da atera katetik"
 
-#: gxml/Object.vala:407
+#: gxml/Object.vala:448
 #, c-format
 msgid "Error while attempting to instantiate property object: %s"
 msgstr "Errorea propietate-objektua instantziatzeko saioan: %s"
 
-#: gxml/Object.vala:456
+#: gxml/Object.vala:497
 msgid "Can't set value. It is not a GXmlGXml.Element type"
 msgstr "Ezin da balioa ezarri. Ez da GXmlGXml.Element motakoa"
 
@@ -722,7 +736,7 @@ msgstr "Analisiaren ERROREA: Huts egin du %d lerroko %i atributu-zenbakira mugit
 msgid "Invalid sequence for document type definition: "
 msgstr "Sekuentzia baliogabea dokumentu motaren definiziorako: "
 
-#: gxml/XParser.vala:494 gxml/XParser.vala:600 gxml/XParser.vala:672
+#: gxml/XParser.vala:494 gxml/XParser.vala:601 gxml/XParser.vala:681
 msgid "Internal Error: No TextWriter initialized"
 msgstr "Barneko errorea: Ez da TextWriter hasieratu"
 
@@ -741,6 +755,14 @@ msgstr "Ez da aurkitu elementua honako posizioan: %i: %s"
 #, c-format
 msgid "Collection type %s, initialization error: %s"
 msgstr "%s bilduma mota, hasieratze-errorea: %s"
+
+#~ msgid "Creating a namespaced element with invalid node name"
+#~ msgstr ""
+#~ "Nodo-izen baliogabea duen izen-espaziodun elementu bat sortzen ari da"
+
+#~ msgid "Creating a namespaced element with invalid namespace"
+#~ msgstr ""
+#~ "Izen-espazio baliogabea duen izen-espaziodun elementu bat sortzen ari da"
 
 #~ msgid "stream doesn't provide data"
 #~ msgstr "korronteak ez du daturik hornitu"
